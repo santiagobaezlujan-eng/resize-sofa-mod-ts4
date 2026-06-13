@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<I c="Interaction" i="resize_sofa_interaction" m="interactions.base">
+    <V n="display_name">Cambiar tamaño del sofá</V>
+    <V n="description">Permite cambiar el tamaño del sofá usando un slider</V>
+    
+    <!-- Configuración de la interacción -->
+    <V n="affordance_type">Affordance</V>
+    <V n="pie_menu_category">Object</V>
+    
+    <!-- Script que ejecuta -->
+    <V n="script_module">ResizeSofaMod.resize_mod.ResizeObjectInteraction</V>
+    
+    <!-- Solo mostrar en objetos compatibles -->
+    <V n="test_affordance">
+        <U n="Test">
+            <V n="affordance">object_type.is_sofa</V>
+        </U>
+    </V>
+    
+    <!-- Parámetros -->
+    <V n="interaction_params">
+        <U n="Param">
+            <V n="name">object_id</V>
+            <V n="type">int</V>
+        </U>
+    </V>
+</I>

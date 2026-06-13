@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DialogSlider>
+    <DialogDescription>Cambiar tamaño del objeto</DialogDescription>
+    
+    <DialogTitle>
+        <LocalizationToken token="dialog_title">Selecciona el tamaño del sofá</LocalizationToken>
+    </DialogTitle>
+    
+    <MinValue>0</MinValue>
+    <MaxValue>2</MaxValue>
+    <DefaultValue>1</DefaultValue>
+    <StepValue>1</StepValue>
+    
+    <!-- Opciones del slider -->
+    <SliderOptions>
+        <Option value="0">
+            <Label>Pequeño (1 cuerpo)</Label>
+            <Description>Sofá compacto para espacios reducidos</Description>
+            <Price>150</Price>
+        </Option>
+        <Option value="1">
+            <Label>Mediano (2 cuerpos)</Label>
+            <Description>Sofá estándar, ideal para la mayoría de espacios</Description>
+            <Price>180</Price>
+        </Option>
+        <Option value="2">
+            <Label>Grande (3 cuerpos)</Label>
+            <Description>Sofá espacioso para salas grandes</Description>
+            <Price>290</Price>
+        </Option>
+    </SliderOptions>
+    
+    <!-- Botones -->
+    <Buttons>
+        <Button id="confirm">Cambiar tamaño</Button>
+        <Button id="cancel">Cancelar</Button>
+    </Buttons>
+</DialogSlider>
